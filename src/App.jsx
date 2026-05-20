@@ -1,29 +1,31 @@
-import './App.css';
+export default function CardNeymar() {
+  const imagens = [
+    "https://www.neymarjr.com/pt/futebol",
+    "https://www.neymarjr.com/pt/futebol",
+    "https://www.neymarjr.com/pt/futebol",
+  ];
 
-function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src="Octocat.png" className="App-logo" alt="logo" />
-        <p>
-          GitHub Codespaces <span className="heart">♥️</span> React
-        </p>
-        <p className="small">
-          Edit <code>src/App.jsx</code> and save to reload.
-        </p>
-        <p>
-          <a
-            className="App-link"
-            href="https://reactjs.org"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Learn React
-          </a>
-        </p>
-      </header>
+    <div style={{ display: "flex", gap: "10px" }}>
+      {imagens.map((img, i) => (
+        <div
+          key={i}
+          style={{
+            width: "120px",
+            border: "1px solid #ccc",
+            borderRadius: "10px",
+            overflow: "hidden",
+            textAlign: "center",
+          }}
+        >
+          <img
+            src={img}
+            alt="Neymar"
+            style={{ width: "100%", height: "140px", objectFit: "cover" }}
+          />
+          <h4>Neymar</h4>
+        </div>
+      ))}
     </div>
   );
 }
-
-export default App;
